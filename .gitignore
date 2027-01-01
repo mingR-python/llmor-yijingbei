@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+local-results/
+artifacts/
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+examples/submission.json
+examples/container/submission.json
+
+versions/
+backup/
+backups/
+*.log
+*.tmp
+
+# Personal model settings and credentials
+.env
+.env.*
+configs/*.local.json
+
+# Local run artifacts
+local-results/
+*.jsonl.gz
